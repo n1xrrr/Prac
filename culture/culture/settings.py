@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-y)83a7u=py68620jpd3sr9003+u21^_(0&shso$a06d$@qpxsz
 DEBUG = True
 
 ALLOWED_HOSTS = []
-
+STATIC_URL = 'static/'
 
 # Application definition
 

@@ -29,7 +29,7 @@ class Event(models.Model):
         ('theatre', 'Театр'),
         ('show', 'Шоу'),
         ('concert', 'Концерт'),
-        ('other', 'Другое'),
+        ('other', 'Прочее'),
     ]
 
     title = models.CharField(max_length=255, verbose_name="Название")

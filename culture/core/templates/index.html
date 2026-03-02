@@ -3,7 +3,6 @@
 <head>
     <title>Главная страница</title>
     <style>
-        /* Простейший стиль для модального окна */
         .modal {
             display: none;
             position: fixed;
@@ -39,10 +38,9 @@
 
 <header>
     {% if user.is_authenticated %}
-        <span>Привет, {{ user.full_name }}</span>
-        <a href="{% url 'logout' %}">Выйти</a>
+        <a href = "/profile">{{ user.full_name }}</a>
     {% else %}
-        <button onclick="openModal()">Войти / Зарегистрироваться</button>
+        <button onclick="openModal()">Вход</button>
     {% endif %}
 </header>
 
